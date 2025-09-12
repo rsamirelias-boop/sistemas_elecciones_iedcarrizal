@@ -7,7 +7,7 @@ body {
 }
 
 header {
-    background-color: #ebda44;
+    background-color: #449aeb;
     color: white;
     padding: 20px;
 }
@@ -60,20 +60,20 @@ input, textarea, button {
 
 button {
     background-color: (236, 255, 127);
-    color:#ebda44;
+    color:#449aeb;
     border: none;
     cursor: pointer;
     border-radius: 5px;
 }
 
 button:hover {
-    background-color: #ebda44;
+    background-color: #449aeb;
 
 
 }
 
 footer {
-    background-color:#ebda44 ;
+    background-color:#449aeb ;
     color: antiquewhite;
     padding: 10px;
     margin-top:  30px;
